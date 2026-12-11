@@ -1,0 +1,574 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Découvrez les services de Tounes Travel VIP : transport, hébergement, circuits, assistance et voyages personnalisés.">
+
+    <meta name="theme-color" content="#142b3b">
+
+    <title>Nos Services | Tounes Travel VIP</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/services.css">
+
+    <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/services.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header site-header">
+
+        <div class="header__container">
+
+            <!-- LOGO -->
+            <a href="../index.html" class="header__logo">
+                <span>Tounes</span>
+                <strong>Travel VIP</strong>
+            </a>
+
+            <!-- NAVIGATION -->
+            <nav class="navigation"
+                 id="mainNav"
+                 aria-label="Navigation principale">
+
+                <ul class="navigation__list">
+
+                    <li class="navigation__item">
+                        <a href="../index.html">
+                            Accueil
+                        </a>
+                    </li>
+
+                    <li class="navigation__item">
+                        <a href="./destinations.html">
+                            Destinations
+                        </a>
+                    </li>
+
+                    <li class="navigation__item">
+                        <a href="./services.html"
+                           class="active"
+                           aria-current="page">
+                            Services
+                        </a>
+                    </li>
+
+                    <li class="navigation__item">
+                        <a href="./about.html">
+                            À propos
+                        </a>
+                    </li>
+
+                    <li class="navigation__item">
+                        <a href="./contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- ACTIONS -->
+            <div class="header__actions">
+
+                <button class="header__theme-button"
+                        id="themeToggle"
+                        type="button"
+                        aria-label="Activer le mode sombre"
+                        aria-pressed="false">
+
+                    <span aria-hidden="true">☾</span>
+
+                </button>
+
+                <button class="navigation__toggle"
+                        id="mobileMenu"
+                        type="button"
+                        aria-label="Ouvrir le menu"
+                        aria-expanded="false"
+                        aria-controls="mainNav">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="services-hero">
+
+            <div class="services-hero__overlay"></div>
+
+            <div class="container services-hero__content">
+
+                <span class="services-eyebrow">
+                    TOUNES TRAVEL VIP
+                </span>
+
+                <h1>
+                    Des services pensés pour vos voyages
+                </h1>
+
+                <p>
+                    Nous vous accompagnons à chaque étape pour transformer
+                    vos envies de voyage en expériences inoubliables.
+                </p>
+
+                <a href="#services" class="services-btn">
+                    Découvrir nos services
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="services-intro section-padding">
+
+            <div class="container">
+
+                <span class="section-eyebrow">
+                    NOTRE EXPERTISE
+                </span>
+
+                <h2>
+                    Voyagez en toute sérénité
+                </h2>
+
+                <p>
+                    Chez Tounes Travel VIP, nous proposons une gamme complète
+                    de services pour organiser vos voyages en Tunisie et à
+                    l'international. Notre priorité est de vous offrir confort,
+                    qualité et accompagnement personnalisé.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES -->
+        <section class="services-list section-padding" id="services">
+
+            <div class="container">
+
+                <div class="services-section-heading">
+
+                    <span class="section-eyebrow">
+                        CE QUE NOUS PROPOSONS
+                    </span>
+
+                    <h2>Nos services</h2>
+
+                    <p>
+                        Découvrez nos solutions pour voyager selon vos envies.
+                    </p>
+
+                </div>
+
+
+                <!-- FILTRES -->
+                <div class="services-filters"
+                     aria-label="Filtrer les services">
+
+                    <button class="services-filter is-active"
+                            type="button"
+                            data-filter="all"
+                            aria-pressed="true">
+                        Tous
+                    </button>
+
+                    <button class="services-filter"
+                            type="button"
+                            data-filter="transport"
+                            aria-pressed="false">
+                        Transport
+                    </button>
+
+                    <button class="services-filter"
+                            type="button"
+                            data-filter="hebergement"
+                            aria-pressed="false">
+                        Hébergement
+                    </button>
+
+                    <button class="services-filter"
+                            type="button"
+                            data-filter="circuits"
+                            aria-pressed="false">
+                        Circuits
+                    </button>
+
+                    <button class="services-filter"
+                            type="button"
+                            data-filter="accompagnement"
+                            aria-pressed="false">
+                        Accompagnement
+                    </button>
+
+                </div>
+
+
+                <p class="services-list__feedback"
+                   id="servicesFeedback"
+                   aria-live="polite">
+                    6 services disponibles
+                </p>
+
+
+                <!-- CARTES DES SERVICES -->
+                <div class="services-grid" id="servicesGrid">
+
+
+                    <article class="service-card"
+                             data-category="transport">
+
+                        <div class="service-card__image">
+
+                            <img src="../assets/images/transport.jpg"
+                                 alt="Transport et déplacement pendant un voyage"
+                                 loading="lazy">
+
+                            <span class="service-card__number">01</span>
+
+                        </div>
+
+                        <div class="service-card__content">
+
+                            <span class="service-card__tag">
+                                Transport
+                            </span>
+
+                            <h3>Transport & Transferts</h3>
+
+                            <p>
+                                Profitez de solutions de transport confortables
+                                pour vos déplacements, transferts et excursions.
+                            </p>
+
+                            <a href="./service-details.html?service=transport"
+                               class="service-card__link">
+                                En savoir plus
+                                <span aria-hidden="true">→</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="service-card"
+                             data-category="hebergement">
+
+                        <div class="service-card__image">
+
+                            <img src="../assets/images/hammamet.jpg"
+                                 alt="Hébergement dans un établissement touristique"
+                                 loading="lazy">
+
+                            <span class="service-card__number">02</span>
+
+                        </div>
+
+                        <div class="service-card__content">
+
+                            <span class="service-card__tag">
+                                Hébergement
+                            </span>
+
+                            <h3>Hôtels & Hébergements</h3>
+
+                            <p>
+                                Découvrez des hébergements sélectionnés selon
+                                votre budget, vos préférences et votre confort.
+                            </p>
+
+                            <a href="./service-details.html?service=hebergement"
+                               class="service-card__link">
+                                En savoir plus
+                                <span aria-hidden="true">→</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="service-card"
+                             data-category="circuits">
+
+                        <div class="service-card__image">
+
+                            <img src="../assets/images/tozeur.jpg"
+                                 alt="Paysage et découverte de Tozeur en Tunisie"
+                                 loading="lazy">
+
+                            <span class="service-card__number">03</span>
+
+                        </div>
+
+                        <div class="service-card__content">
+
+                            <span class="service-card__tag">
+                                Découverte
+                            </span>
+
+                            <h3>Circuits & Excursions</h3>
+
+                            <p>
+                                Explorez des destinations exceptionnelles grâce
+                                à des circuits organisés et des excursions variées.
+                            </p>
+
+                            <a href="./service-details.html?service=circuits"
+                               class="service-card__link">
+                                En savoir plus
+                                <span aria-hidden="true">→</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="service-card"
+                             data-category="accompagnement">
+
+                        <div class="service-card__image">
+
+                            <img src="../assets/images/voyage.jpg"
+                                 alt="Découverte de Sidi Bou Saïd"
+                                 loading="lazy">
+
+                            <span class="service-card__number">04</span>
+
+                        </div>
+
+                        <div class="service-card__content">
+
+                            <span class="service-card__tag">
+                                Assistance
+                            </span>
+
+                            <h3>Assistance & Accompagnement</h3>
+
+                            <p>
+                                Bénéficiez d'un accompagnement et d'une assistance
+                                pour préparer votre séjour en toute tranquillité.
+                            </p>
+
+                            <a href="./service-details.html?service=assistance"
+                               class="service-card__link">
+                                En savoir plus
+                                <span aria-hidden="true">→</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="service-card"
+                             data-category="circuits">
+
+                        <div class="service-card__image">
+
+                            <img src="../assets/images/japon.jpg"
+                                 alt="Paysage et culture japonaise"
+                                 loading="lazy">
+
+                            <span class="service-card__number">05</span>
+
+                        </div>
+
+                        <div class="service-card__content">
+
+                            <span class="service-card__tag">
+                                International
+                            </span>
+
+                            <h3>Voyages Culturels</h3>
+
+                            <p>
+                                Partez à la découverte des cultures, traditions,
+                                patrimoines et expériences du monde entier.
+                            </p>
+
+                            <a href="./service-details.html?service=culture"
+                               class="service-card__link">
+                                En savoir plus
+                                <span aria-hidden="true">→</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="service-card"
+                             data-category="accompagnement">
+
+                        <div class="service-card__image">
+
+                            <img src="../assets/images/v1.jpg"
+                                 alt="Paysage de l'île de Djerba en Tunisie"
+                                 loading="lazy">
+
+                            <span class="service-card__number">06</span>
+
+                        </div>
+
+                        <div class="service-card__content">
+
+                            <span class="service-card__tag">
+                                Sur mesure
+                            </span>
+
+                            <h3>Voyages Personnalisés</h3>
+
+                            <p>
+                                Construisez un voyage adapté à vos envies,
+                                votre rythme, vos attentes et votre budget.
+                            </p>
+
+                            <a href="./service-details.html?service=personnalise"
+                               class="service-card__link">
+                                En savoir plus
+                                <span aria-hidden="true">→</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROCESSUS -->
+        <section class="services-process section-padding">
+
+            <div class="container">
+
+                <div class="services-section-heading">
+
+                    <span class="section-eyebrow">
+                        COMMENT ÇA MARCHE ?
+                    </span>
+
+                    <h2>Votre voyage en 3 étapes</h2>
+
+                </div>
+
+
+                <div class="process-grid">
+
+                    <article class="process-card">
+
+                        <span>01</span>
+
+                        <h3>Exprimez vos envies</h3>
+
+                        <p>
+                            Présentez-nous votre destination et vos préférences.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-card">
+
+                        <span>02</span>
+
+                        <h3>Préparons votre séjour</h3>
+
+                        <p>
+                            Nous vous aidons à organiser les différentes étapes.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-card">
+
+                        <span>03</span>
+
+                        <h3>Profitez du voyage</h3>
+
+                        <p>
+                            Partez à la découverte et profitez de votre expérience.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA -->
+        <section class="services-cta">
+
+            <div class="container">
+
+                <span class="section-eyebrow">
+                    PRÊT À PARTIR ?
+                </span>
+
+                <h2>
+                    Créons ensemble votre prochaine aventure
+                </h2>
+
+                <p>
+                    Contactez notre équipe pour préparer votre prochain voyage.
+                </p>
+
+                <a href="./contact.html" class="services-btn">
+                    Contactez-nous
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p data-current-year>
+                © 2026 Tounes Travel VIP. Tous droits réservés.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

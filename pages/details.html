@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explorez les destinations avec Tounes Travel VIP : patrimoine, culture, expériences et conseils pratiques.">
+    <meta name="theme-color" content="#142b3b">
+
+    <title>Découvrir la destination | Tounes Travel VIP</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/details.css">
+
+    <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/details.js"></script>
+</head>
+
+<body class="details-page">
+
+    <!-- HEADER -->
+    <header class="details-header">
+        <div class="details-header__inner">
+
+            <a href="../index.html" class="details-logo">
+                <span class="details-logo__symbol">T</span>
+                <span>TOUNES <strong>TRAVEL VIP</strong></span>
+            </a>
+
+            <nav class="details-navigation" aria-label="Navigation principale">
+                <a href="../index.html">Accueil</a>
+                <a href="destinations.html" class="active">Destinations</a>
+                <a href="about.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="contact.html" class="header-contact">
+                Planifier un voyage
+                <span>↗</span>
+            </a>
+
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- BREADCRUMB -->
+        <div class="details-breadcrumb">
+            <div class="details-container">
+                <a href="../index.html">Accueil</a>
+                <span>/</span>
+                <a href="destinations.html">Destinations</a>
+                <span>/</span>
+                <strong id="breadcrumb-name">Découvrir</strong>
+            </div>
+        </div>
+
+        <!-- SEARCH -->
+        <section class="details-search-section">
+            <div class="details-container">
+
+                <div class="details-search-heading">
+                    <span class="eyebrow">VOTRE PROCHAINE AVENTURE</span>
+                    <h1>Où souhaitez-vous <span>voyager ?</span></h1>
+                    <p>Recherchez une destination et découvrez toutes ses richesses.</p>
+                </div>
+
+                <form id="details-search-form" class="details-search-form">
+
+                    <div class="search-input-wrapper">
+                        <span class="search-icon">⌕</span>
+
+                        <input
+                            type="search"
+                            id="destination-search"
+                            placeholder="Ex : Djerba, Japon, France..."
+                            list="destination-suggestions"
+                            autocomplete="off"
+                            aria-label="Rechercher une destination"
+                        >
+
+                        <datalist id="destination-suggestions">
+                            <option value="Sidi Bou Saïd">
+                            <option value="Tozeur">
+                            <option value="Hammamet">
+                            <option value="Djerba">
+                            <option value="Kairouan">
+                            <option value="Douz">
+                            <option value="France">
+                            <option value="Italie">
+                            <option value="Turquie">
+                            <option value="Espagne">
+                            <option value="Japon">
+                            <option value="Maroc">
+                        </datalist>
+
+                        <button type="submit" class="search-submit">
+                            Rechercher
+                        </button>
+                    </div>
+
+                    <p id="search-message" class="search-message" aria-live="polite">
+                        Explorez nos destinations
+                    </p>
+
+                </form>
+            </div>
+        </section>
+
+        <!-- HERO -->
+        <section class="details-hero" id="details-hero">
+
+            <div class="details-hero__overlay"></div>
+
+            <div class="details-container details-hero__content">
+
+                <span class="hero-category" id="destination-category">
+                    DESTINATION
+                </span>
+
+                <h2 id="destination-name">Découvrez votre destination</h2>
+
+                <p id="destination-intro">
+                    Une expérience unique vous attend.
+                </p>
+
+                <div class="hero-location">
+                    <span>⌖</span>
+                    <span id="destination-location">Destination</span>
+                </div>
+
+                <a href="#destination-overview" class="hero-button">
+                    Explorer la destination
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+            <div class="hero-scroll">
+                DÉFILER POUR EXPLORER
+            </div>
+
+        </section>
+
+        <!-- OVERVIEW -->
+        <section class="details-section overview-section" id="destination-overview">
+            <div class="details-container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">01 — PRÉSENTATION</span>
+                    <h2>Une destination <span>à découvrir</span></h2>
+                    <p>Découvrez l'identité, les paysages et les particularités de cette destination.</p>
+                </div>
+
+                <div class="overview-grid">
+
+                    <div class="overview-main">
+                        <p id="destination-description"></p>
+                        <p id="destination-description-extra"></p>
+                    </div>
+
+                    <aside class="overview-card">
+                        <span class="overview-card__icon">✦</span>
+                        <h3 id="destination-info-title">À retenir</h3>
+                        <p id="destination-info"></p>
+
+                        <div class="overview-divider"></div>
+
+                        <h4>Meilleure période</h4>
+                        <p id="destination-season"></p>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORY -->
+        <section class="details-section history-section">
+            <div class="details-container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">02 — HISTOIRE & PATRIMOINE</span>
+                    <h2>Un héritage <span>remarquable</span></h2>
+                    <p>Un voyage à travers les époques et les civilisations.</p>
+                </div>
+
+                <div class="history-grid">
+                    <div class="history-main">
+                        <h3 id="destination-history-title">Une histoire fascinante</h3>
+                        <p id="destination-history"></p>
+                    </div>
+
+                    <div class="heritage-card">
+                        <span>✧</span>
+                        <h3>Patrimoine</h3>
+                        <p id="destination-heritage"></p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CULTURE -->
+        <section class="details-section culture-section">
+            <div class="details-container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">03 — CULTURE & TRADITIONS</span>
+                    <h2>Une culture <span>authentique</span></h2>
+                    <p>Immergez-vous dans les traditions et le mode de vie local.</p>
+                </div>
+
+                <div class="culture-grid">
+                    <article class="culture-card">
+                        <span class="culture-icon">◈</span>
+                        <h3>Identité culturelle</h3>
+                        <p id="destination-culture"></p>
+                    </article>
+
+                    <article class="culture-card">
+                        <span class="culture-icon">✺</span>
+                        <h3>Traditions locales</h3>
+                        <p id="destination-traditions"></p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PLACES -->
+        <section class="details-section places-section">
+            <div class="details-container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">04 — LIEUX INCONTOURNABLES</span>
+                    <h2>Les endroits à <span>visiter</span></h2>
+                    <p>Les lieux emblématiques qui rendent cette destination exceptionnelle.</p>
+                </div>
+
+                <div class="details-cards-grid" id="destination-places"></div>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCES -->
+        <section class="details-section experiences-section">
+            <div class="details-container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">05 — EXPÉRIENCES</span>
+                    <h2>Vivez des moments <span>inoubliables</span></h2>
+                    <p>Des activités pour découvrir la destination autrement.</p>
+                </div>
+
+                <div class="experiences-grid" id="destination-experiences"></div>
+
+            </div>
+        </section>
+
+        <!-- FOOD -->
+        <section class="details-section food-section">
+            <div class="details-container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">06 — GASTRONOMIE</span>
+                    <h2>Les saveurs <span>du voyage</span></h2>
+                    <p>Découvrez les spécialités culinaires qui racontent l'histoire de la destination.</p>
+                </div>
+
+                <p class="food-intro" id="destination-food-intro"></p>
+
+                <div class="food-grid" id="destination-food-list"></div>
+
+            </div>
+        </section>
+
+        <!-- PRACTICAL GUIDE -->
+        <section class="details-section practical-section">
+            <div class="details-container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">07 — GUIDE PRATIQUE</span>
+                    <h2>Préparez votre <span>séjour</span></h2>
+                    <p>Toutes les informations utiles pour organiser votre voyage sereinement.</p>
+                </div>
+
+                <p class="practical-intro" id="practical-intro-text"></p>
+
+                <div class="practical-grid">
+
+                    <article class="practical-card">
+                        <span>✈</span>
+                        <h3>Comment y accéder</h3>
+                        <p id="practical-access"></p>
+                    </article>
+
+                    <article class="practical-card">
+                        <span>↗</span>
+                        <h3>Se déplacer</h3>
+                        <p id="practical-transport"></p>
+                    </article>
+
+                    <article class="practical-card">
+                        <span>⌂</span>
+                        <h3>Hébergement</h3>
+                        <p id="practical-accommodation"></p>
+                    </article>
+
+                    <article class="practical-card">
+                        <span>€</span>
+                        <h3>Budget indicatif</h3>
+                        <p id="practical-budget"></p>
+                    </article>
+
+                    <article class="practical-card">
+                        <span>▤</span>
+                        <h3>Formalités</h3>
+                        <p id="practical-formalities"></p>
+                    </article>
+
+                    <article class="practical-card">
+                        <span>✚</span>
+                        <h3>Santé et sécurité</h3>
+                        <p id="practical-health"></p>
+                    </article>
+
+                    <article class="practical-card">
+                        <span>◎</span>
+                        <h3>Services utiles</h3>
+                        <p id="practical-services"></p>
+                    </article>
+
+                    <article class="practical-card">
+                        <span>◷</span>
+                        <h3>Durée conseillée</h3>
+                        <p id="practical-duration"></p>
+                    </article>
+
+                </div>
+
+                <div class="travel-advice">
+                    <span>✦</span>
+                    <div>
+                        <h3>Notre conseil voyage</h3>
+                        <p id="practical-advice"></p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="details-cta">
+            <div class="details-container">
+
+                <span class="eyebrow">VOTRE PROCHAINE AVENTURE COMMENCE ICI</span>
+
+                <h2>Prêt à découvrir <span>le monde ?</span></h2>
+
+                <p>Explorez nos autres destinations et trouvez votre prochaine expérience.</p>
+
+                <div class="cta-actions">
+                    <a href="destinations.html" class="cta-primary">
+                        Toutes les destinations
+                        <span>→</span>
+                    </a>
+
+                    <a href="contact.html" class="cta-secondary">
+                        Nous contacter
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="details-footer">
+        <div class="details-container details-footer__inner">
+
+            <a href="../index.html" class="details-logo details-logo--footer">
+                <span class="details-logo__symbol">T</span>
+                <span>TOUNES <strong>TRAVEL VIP</strong></span>
+            </a>
+
+            <p>Explorez le monde, vivez l'exceptionnel.</p>
+
+            <span>© <span id="details-year"></span> Tounes Travel VIP. Tous droits réservés.</span>
+
+        </div>
+    </footer>
+
+</body>
+</html>

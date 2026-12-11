@@ -1,0 +1,1009 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Découvrez les plus belles destinations de Tunisie et du monde avec Tounes Travel VIP.">
+
+    <meta name="theme-color" content="#172d36">
+
+    <title>Nos Destinations | Tounes Travel VIP</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/destination.css">
+    <script type="module" src="../js/destinations.js"></script>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header site-header">
+
+    <div class="header__container">
+
+        <!-- LOGO -->
+        <a href="../index.html" class="header__logo">
+            <span>Tounes</span>
+            <strong>Travel VIP</strong>
+        </a>
+
+        <!-- NAVIGATION -->
+        <nav class="navigation" id="mainNav"
+             aria-label="Navigation principale">
+
+            <ul class="navigation__list">
+
+                <li>
+                    <a href="../index.html">Accueil</a>
+                </li>
+
+                <li>
+                    <a href="./destinations.html"
+                    class="active"
+       aria-current="page">
+                       Destinations</a>
+                </li>
+
+                <li>
+                    <a href="./services.html">Services</a>
+                </li>
+
+                <li>
+                    <a href="./about.html">À propos</a>
+                </li>
+
+                <li>
+                    <a href="./contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- ACTIONS -->
+        <div class="header__actions">
+
+            <button class="header__theme-button"
+                    id="themeToggle"
+                    type="button"
+                    aria-label="Changer le thème">
+                ☾
+            </button>
+
+            <button class="mobile-menu navigation__toggle"
+                    id="mobileMenu"
+                    type="button"
+                    aria-label="Ouvrir le menu"
+                    aria-expanded="false"
+                    aria-controls="mainNav">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="destination-hero">
+
+            <div class="destination-hero__overlay"></div>
+
+            <div class="destination-hero__content">
+
+                <span class="hero-eyebrow">
+                    YOUR NEXT JOURNEY STARTS HERE
+                </span>
+
+                <h1>
+                    Explorez le monde,
+                    <span>à votre manière.</span>
+                </h1>
+
+                <p>
+                    Des paysages authentiques de Tunisie aux destinations
+                    les plus fascinantes du monde, trouvez le voyage
+                    qui vous ressemble.
+                </p>
+
+                <a href="#explorer" class="hero-button">
+                    Explorer les destinations
+                    <span aria-hidden="true">↓</span>
+                </a>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>12 DESTINATIONS À EXPLORER</span>
+                <span>01 — 12</span>
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH -->
+
+        <section class="destination-explorer" id="explorer">
+
+            <div class="explorer-heading">
+
+                <span class="section-eyebrow">
+                    FIND YOUR ESCAPE
+                </span>
+
+                <h2>
+                    Où souhaitez-vous
+                    <span>partir ?</span>
+                </h2>
+
+                <p>
+                    Recherchez une destination et laissez-vous inspirer
+                    par votre prochaine aventure.
+                </p>
+
+            </div>
+
+
+            <div class="search-wrapper">
+
+                <span class="search-icon" aria-hidden="true">⌕</span>
+
+                <input
+                    type="search"
+                    id="destinationSearch"
+                    placeholder="Rechercher un pays, une ville..."
+                    autocomplete="off"
+                    aria-label="Rechercher parmi les destinations"
+                >
+
+                <button
+                    type="button"
+                    id="clearSearch"
+                    aria-label="Effacer la recherche"
+                    hidden>
+                    ✕
+                </button>
+
+            </div>
+
+            <div class="search-status">
+
+                <p id="searchFeedback" aria-live="polite">
+                    12 destinations à découvrir
+                </p>
+
+                <span>RECHERCHE INSTANTANÉE</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TUNISIA ================= -->
+
+        <section class="destination-section"
+                 id="tunisia-section">
+
+            <div class="section-heading">
+
+                <div class="section-heading__text">
+
+                    <span class="section-eyebrow">
+                        THE BEAUTY OF OUR LAND
+                    </span>
+
+                    <h2>
+                        Destinations en
+                        <span>Tunisie.</span>
+                    </h2>
+
+                    <p>
+                        Découvrez les trésors de notre pays :
+                        entre mer Méditerranée, villages authentiques,
+                        oasis et paysages sahariens.
+                    </p>
+
+                </div>
+
+                <div class="section-counter">
+                    <span>01</span>
+                    <span class="counter-line"></span>
+                    <span>06</span>
+                    <small>DESTINATIONS</small>
+                </div>
+
+            </div>
+
+
+            <div class="destination-grid" id="tunisia-grid">
+
+                <!-- DJERBA -->
+
+                <article class="destination-card"
+                         data-search="djerba jerba tunisie ile plage houmt souk guellala">
+
+                    <a href="details.html?destination=djerba"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&fit=crop&w=900&q=80"
+                            alt="Paysage côtier méditerranéen"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">ÎLE & DÉTENTE</span>
+
+                        <span class="image-number">01</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            MÉDENINE, TUNISIE
+                        </div>
+
+                        <h3>Djerba</h3>
+
+                        <p>
+                            Une île méditerranéenne pleine de charme,
+                            célèbre pour ses plages dorées, ses villages
+                            traditionnels et son artisanat.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Culture · Mer · Évasion</span>
+
+                            <a href="details.html?destination=djerba"
+                               aria-label="Découvrir Djerba">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- TOZEUR -->
+
+                <article class="destination-card"
+                         data-search="tozeur tunisie oasis desert chebika chott jerid">
+
+                    <a href="details.html?destination=tozeur"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=80"
+                            alt="Paysage désertique et dunes de sable"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">OASIS & DÉSERT</span>
+
+                        <span class="image-number">02</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            SUD-OUEST, TUNISIE
+                        </div>
+
+                        <h3>Tozeur</h3>
+
+                        <p>
+                            Un univers saharien fascinant entre palmeraies,
+                            architecture en briques traditionnelles
+                            et oasis de montagne.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Nature · Désert · Aventure</span>
+
+                            <a href="details.html?destination=tozeur"
+                               aria-label="Découvrir Tozeur">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HAMMAMET -->
+
+                <article class="destination-card"
+                         data-search="hammamet tunisie plage mer nabeul cap bon yasmine">
+
+                    <a href="details.html?destination=hammamet"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+                            alt="Plage méditerranéenne et eau turquoise"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">MER & DÉTENTE</span>
+
+                        <span class="image-number">03</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            NABEUL, TUNISIE
+                        </div>
+
+                        <h3>Hammamet</h3>
+
+                        <p>
+                            Une station balnéaire élégante qui associe
+                            plages ensoleillées, médina historique,
+                            jardins et ambiance méditerranéenne.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Plage · Loisirs · Culture</span>
+
+                            <a href="details.html?destination=hammamet"
+                               aria-label="Découvrir Hammamet">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- KAIROUAN -->
+
+                <article class="destination-card"
+                         data-search="kairouan qayrawan tunisie histoire patrimoine grande mosquee aghlabides">
+
+                    <a href="details.html?destination=kairouan"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1569949381669-ecf31ae8e613?auto=format&fit=crop&w=900&q=80"
+                            alt="Architecture historique"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">HISTOIRE & PATRIMOINE</span>
+
+                        <span class="image-number">04</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            CENTRE, TUNISIE
+                        </div>
+
+                        <h3>Kairouan</h3>
+
+                        <p>
+                            Une ville historique remarquable,
+                            connue pour ses monuments religieux,
+                            ses tapis et son héritage culturel.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Histoire · Culture · Artisanat</span>
+
+                            <a href="details.html?destination=kairouan"
+                               aria-label="Découvrir Kairouan">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DOUZ -->
+
+                <article class="destination-card"
+                         data-search="douz tunisie sahara desert kebili dunes aventure nomades">
+
+                    <a href="details.html?destination=douz"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=900&q=80"
+                            alt="Grandes dunes du désert"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">SAHARA & AVENTURE</span>
+
+                        <span class="image-number">05</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            KÉBILI, TUNISIE
+                        </div>
+
+                        <h3>Douz</h3>
+
+                        <p>
+                            La porte du Sahara tunisien, une invitation
+                            à découvrir les dunes, les traditions
+                            nomades et l'immensité du désert.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Désert · Nature · Aventure</span>
+
+                            <a href="details.html?destination=douz"
+                               aria-label="Découvrir Douz">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SIDI BOU SAID -->
+
+                <article class="destination-card"
+                         data-search="sidi bou said tunis tunisie village bleu blanc mediterranee">
+
+                    <a href="details.html?destination=sidi-bou-said"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=900&q=80"
+                            alt="Village méditerranéen aux maisons blanches"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">CHARME & AUTHENTICITÉ</span>
+
+                        <span class="image-number">06</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            TUNIS, TUNISIE
+                        </div>
+
+                        <h3>Sidi Bou Saïd</h3>
+
+                        <p>
+                            Un village emblématique aux maisons blanches,
+                            aux portes bleues et aux panoramas
+                            exceptionnels sur la Méditerranée.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Architecture · Art · Mer</span>
+
+                            <a href="details.html?destination=sidi-bou-said"
+                               aria-label="Découvrir Sidi Bou Saïd">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INTERNATIONAL ================= -->
+
+        <section class="destination-section international-section"
+                 id="international-section">
+
+            <div class="section-heading">
+
+                <div class="section-heading__text">
+
+                    <span class="section-eyebrow">
+                        BEYOND THE HORIZON
+                    </span>
+
+                    <h2>
+                        Destinations
+                        <span>internationales.</span>
+                    </h2>
+
+                    <p>
+                        Ouvrez vos horizons et explorez des pays
+                        extraordinaires, riches en cultures,
+                        en paysages et en expériences.
+                    </p>
+
+                </div>
+
+                <div class="section-counter">
+                    <span>02</span>
+                    <span class="counter-line"></span>
+                    <span>06</span>
+                    <small>DESTINATIONS</small>
+                </div>
+
+            </div>
+
+
+            <div class="destination-grid" id="international-grid">
+
+                <!-- FRANCE -->
+
+                <article class="destination-card"
+                         data-search="france paris europe tour eiffel louvre versailles">
+
+                    <a href="details.html?destination=france"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80"
+                            alt="Vue de Paris et de la tour Eiffel"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">ART & ÉLÉGANCE</span>
+
+                        <span class="image-number">01</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            EUROPE OCCIDENTALE
+                        </div>
+
+                        <h3>France</h3>
+
+                        <p>
+                            Découvrez le charme de Paris,
+                            les châteaux historiques, les villages
+                            pittoresques et l'art de vivre français.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Art · Histoire · Gastronomie</span>
+
+                            <a href="details.html?destination=france"
+                               aria-label="Découvrir la France">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ITALIE -->
+
+                <article class="destination-card"
+                         data-search="italie italy rome venise florence colisee europe">
+
+                    <a href="details.html?destination=italie"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80"
+                            alt="Paysage pittoresque italien"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">ART & GASTRONOMIE</span>
+
+                        <span class="image-number">02</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            EUROPE DU SUD
+                        </div>
+
+                        <h3>Italie</h3>
+
+                        <p>
+                            Un voyage au cœur de l'histoire,
+                            de la Renaissance, des villes romantiques
+                            et des saveurs méditerranéennes.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Art · Cuisine · Architecture</span>
+
+                            <a href="details.html?destination=italie"
+                               aria-label="Découvrir l'Italie">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- TURQUIE -->
+
+                <article class="destination-card"
+                         data-search="turquie turkey istanbul cappadoce pamukkale asie europe">
+
+                    <a href="details.html?destination=turquie"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=80"
+                            alt="Mosquée et architecture d'Istanbul"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">CULTURE & ÉVASION</span>
+
+                        <span class="image-number">03</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            EUROPE & ASIE
+                        </div>
+
+                        <h3>Turquie</h3>
+
+                        <p>
+                            Entre Orient et Occident,
+                            découvrez Istanbul, les paysages de Cappadoce
+                            et un patrimoine exceptionnel.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Culture · Histoire · Nature</span>
+
+                            <a href="details.html?destination=turquie"
+                               aria-label="Découvrir la Turquie">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ESPAGNE -->
+
+                <article class="destination-card"
+                         data-search="espagne spain barcelone madrid seville andalousie europe">
+
+                    <a href="details.html?destination=espagne"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=900&q=80"
+                            alt="Architecture de Barcelone"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">SOLEIL & CULTURE</span>
+
+                        <span class="image-number">04</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            EUROPE DU SUD-OUEST
+                        </div>
+
+                        <h3>Espagne</h3>
+
+                        <p>
+                            Un pays vibrant entre architecture,
+                            plages ensoleillées, traditions,
+                            musique et gastronomie.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Culture · Plage · Loisirs</span>
+
+                            <a href="details.html?destination=espagne"
+                               aria-label="Découvrir l'Espagne">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- JAPON -->
+
+                <article class="destination-card"
+                         data-search="japon japan tokyo kyoto mont fuji asie temples">
+
+                    <a href="details.html?destination=japon"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80"
+                            alt="Temple traditionnel au Japon"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">TRADITION & MODERNITÉ</span>
+
+                        <span class="image-number">05</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            ASIE DE L'EST
+                        </div>
+
+                        <h3>Japon</h3>
+
+                        <p>
+                            Une destination fascinante où temples,
+                            jardins traditionnels et métropoles
+                            futuristes se rencontrent.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Tradition · Nature · Innovation</span>
+
+                            <a href="details.html?destination=japon"
+                               aria-label="Découvrir le Japon">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MAROC -->
+
+                <article class="destination-card"
+                         data-search="maroc morocco marrakech fes chefchaouen atlas sahara afrique">
+
+                    <a href="details.html?destination=maroc"
+                       class="destination-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1489749798305-4fea3ae63d43?auto=format&fit=crop&w=900&q=80"
+                            alt="Architecture traditionnelle marocaine"
+                            loading="lazy"
+                            width="900"
+                            height="650">
+
+                        <span class="destination-tag">CULTURE & AUTHENTICITÉ</span>
+
+                        <span class="image-number">06</span>
+
+                    </a>
+
+                    <div class="destination-card__content">
+
+                        <div class="card-location">
+                            <span>⌖</span>
+                            AFRIQUE DU NORD
+                        </div>
+
+                        <h3>Maroc</h3>
+
+                        <p>
+                            Explorez les médinas colorées,
+                            les souks traditionnels, les montagnes
+                            de l'Atlas et les paysages du Sahara.
+                        </p>
+
+                        <div class="card-footer">
+
+                            <span>Culture · Artisanat · Nature</span>
+
+                            <a href="details.html?destination=maroc"
+                               aria-label="Découvrir le Maroc">
+                                Découvrir
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- EMPTY STATE -->
+
+        <section class="empty-results" id="noResults" hidden>
+
+            <span class="empty-icon">⌕</span>
+
+            <h2>Aucune destination trouvée</h2>
+
+            <p>
+                Nous n'avons trouvé aucun résultat.
+                Essayez un autre pays ou une autre ville.
+            </p>
+
+            <button type="button" id="resetSearch">
+                Voir toutes les destinations
+            </button>
+
+        </section>
+
+
+        <!-- DISCOVER BANNER -->
+
+        <section class="travel-banner">
+
+            <div class="travel-banner__content">
+
+                <span>YOUR JOURNEY, YOUR STORY</span>
+
+                <h2>
+                    Le monde est vaste.
+                    <br>
+                    À vous de le découvrir.
+                </h2>
+
+                <p>
+                    Chaque destination possède une histoire.
+                    La vôtre commence ici.
+                </p>
+
+                <a href="../index.html#contact">
+                    Préparer mon voyage
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <a href="../index.html" class="logo footer-logo">
+
+                <span class="logo__symbol">T</span>
+
+                <span class="logo__text">
+                    TOUNES
+                    <small>TRAVEL VIP</small>
+                </span>
+
+            </a>
+
+            <p>
+                Découvrez la beauté de la Tunisie
+                et les merveilles du monde.
+            </p>
+
+            <a href="../index.html">Retour à l'accueil ↗</a>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Tounes Travel VIP. Tous droits réservés.</p>
+            <span>EXPLORE · DISCOVER · EXPERIENCE</span>
+        </div>
+
+    </footer>
+
+
+</body>
+</html>

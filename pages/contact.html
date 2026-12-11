@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Contactez Tounes Travel VIP pour préparer votre prochain voyage en Tunisie ou à l'étranger.">
+
+    <meta name="theme-color" content="#142b3b">
+
+    <title>Contact | Tounes Travel VIP</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/contact.css">
+
+    <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/contact.js"></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Aller au contenu principal
+    </a>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header site-header">
+
+        <div class="header__container">
+
+            <!-- LOGO -->
+            <a href="../index.html" class="header__logo">
+                <span>Tounes</span>
+                <strong>Travel VIP</strong>
+            </a>
+
+            <!-- NAVIGATION -->
+            <nav class="navigation" id="mainNav"
+                 aria-label="Navigation principale">
+
+                <ul class="navigation__list">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="./destinations.html">Destinations</a></li>
+                    <li><a href="./services.html">Services</a></li>
+                    <li><a href="./about.html">À propos</a></li>
+                    <li>
+                        <a href="./contact.html"
+                           class="active"
+                           aria-current="page">Contact</a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            <!-- ACTIONS -->
+            <div class="header__actions">
+
+                <button class="header__theme-button"
+                        id="themeToggle"
+                        type="button"
+                        aria-label="Changer le thème">
+                    ☾
+                </button>
+
+                <button class="mobile-menu navigation__toggle"
+                        id="mobileMenu"
+                        type="button"
+                        aria-label="Ouvrir le menu"
+                        aria-expanded="false"
+                        aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main id="main-content">
+
+        <!-- CONTACT HERO -->
+        <section class="contact-hero">
+
+            <div class="contact-hero__overlay"></div>
+
+            <div class="contact-hero__content">
+
+                <span class="contact-hero__eyebrow">
+                    TOUNES TRAVEL VIP
+                </span>
+
+                <h1>
+                    Parlons de votre
+                    <span>prochaine aventure</span>
+                </h1>
+
+                <p>
+                    Une question, une envie de voyage ou besoin
+                    de conseils ? Notre équipe est là pour vous
+                    accompagner dans chaque étape.
+                </p>
+
+                <a href="#contact-form" class="contact-hero__button">
+                    Envoyer un message
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT INTRO -->
+        <section class="contact-intro section">
+
+            <div class="section__header">
+
+                <p class="section__subtitle">
+                    Restons en contact
+                </p>
+
+                <h2 class="section__title">
+                    Nous sommes à votre écoute
+                </h2>
+
+                <p class="section__description">
+                    Votre prochain voyage commence par une simple
+                    conversation. Choisissez le moyen de contact
+                    qui vous convient.
+                </p>
+
+            </div>
+
+
+            <div class="contact-info">
+
+                <article class="contact-info__card">
+                    <span class="contact-info__icon" aria-hidden="true">✉</span>
+                    <h3>Adresse e-mail</h3>
+                    <p>Écrivez-nous pour toute demande d'information.</p>
+                    <a href="mailto:contact@tounestravelvip.com">
+                        contact@tounestravelvip.com
+                    </a>
+                </article>
+
+                <article class="contact-info__card">
+                    <span class="contact-info__icon" aria-hidden="true">☎</span>
+                    <h3>Téléphone</h3>
+                    <p>Contactez notre équipe pour discuter de votre projet.</p>
+                    <a href="tel:+21670000000">+216 70 000 000</a>
+                </article>
+
+                <article class="contact-info__card">
+                    <span class="contact-info__icon" aria-hidden="true">⌖</span>
+                    <h3>Notre agence</h3>
+                    <p>
+                        Retrouvez-nous en Tunisie pour
+                        préparer votre prochaine aventure.
+                    </p>
+                    <span class="contact-info__detail">Tunisie</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT FORM -->
+        <section class="contact-section section" id="contact-form">
+
+            <div class="contact-section__container">
+
+                <div class="contact-section__info">
+
+                    <span class="contact-section__eyebrow">
+                        ÉCRIVEZ-NOUS
+                    </span>
+
+                    <h2>
+                        Créons ensemble
+                        votre prochain voyage
+                    </h2>
+
+                    <p>
+                        Partagez avec nous vos envies, vos
+                        questions et vos idées. Nous serons
+                        ravis de vous accompagner.
+                    </p>
+
+                    <div class="contact-section__note">
+                        <span aria-hidden="true">✦</span>
+                        <p>
+                            Chaque voyage commence par une
+                            belle idée. Racontez-nous la vôtre !
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-form-wrapper">
+
+                    <h2>Envoyez-nous un message</h2>
+
+                    <p class="contact-form-wrapper__description">
+                        Les champs marqués d'un astérisque sont obligatoires.
+                    </p>
+
+                    <form class="contact-form" id="contactForm">
+
+                        <div class="contact-form__group">
+                            <label for="fullName">Nom et prénom *</label>
+                            <input type="text"
+                                   id="fullName"
+                                   name="fullName"
+                                   placeholder="Votre nom complet"
+                                   autocomplete="name"
+                                   required
+                                   minlength="3">
+                        </div>
+
+                        <div class="contact-form__group">
+                            <label for="email">Adresse e-mail *</label>
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   placeholder="exemple@email.com"
+                                   autocomplete="email"
+                                   required>
+                        </div>
+
+                        <div class="contact-form__group">
+                            <label for="subject">Sujet *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Choisissez un sujet</option>
+                                <option value="Informations">Demande d'informations</option>
+                                <option value="Destination">Choix d'une destination</option>
+                                <option value="Services">Nos services</option>
+                                <option value="Reservation">Projet de voyage</option>
+                                <option value="Autre">Autre demande</option>
+                            </select>
+                        </div>
+
+                        <div class="contact-form__group">
+                            <label for="message">Votre message *</label>
+                            <textarea id="message"
+                                      name="message"
+                                      rows="6"
+                                      placeholder="Parlez-nous de votre projet..."
+                                      required
+                                      minlength="10"></textarea>
+                        </div>
+
+                        <div class="contact-form__consent">
+                            <input type="checkbox"
+                                   id="consent"
+                                   name="consent"
+                                   required>
+                            <label for="consent">
+                                J'accepte que mes informations
+                                soient utilisées pour traiter
+                                ma demande.
+                            </label>
+                        </div>
+
+                        <button type="submit" class="contact-form__button">
+                            Envoyer mon message
+                            <span aria-hidden="true">→</span>
+                        </button>
+
+                        <p class="contact-form__feedback"
+                           id="formFeedback"
+                           role="status"
+                           aria-live="polite"
+                           tabindex="-1"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CTA -->
+        <section class="contact-cta">
+
+            <div class="contact-cta__content">
+
+                <p>TOUNES TRAVEL VIP</p>
+
+                <h2>
+                    Le monde vous attend.
+                    Êtes-vous prêt à partir ?
+                </h2>
+
+                <a href="destinations.html">
+                    Explorer nos destinations
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer__container">
+
+            <div class="footer__brand">
+                <a href="../index.html" class="footer__logo">
+                    Tounes Travel VIP
+                </a>
+                <p>
+                    Explorez la Tunisie et le monde,
+                    une destination à la fois.
+                </p>
+            </div>
+
+            <div class="footer__links">
+                <h2>Liens rapides</h2>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__contact">
+                <h2>Contact</h2>
+                <p>Une question ? Nous sommes à votre écoute.</p>
+                <a href="mailto:contact@tounestravelvip.com">
+                    Nous écrire
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer__bottom">
+            <p>© 2026 Tounes Travel VIP. Tous droits réservés.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
